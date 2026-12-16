@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+<TextView android:id="@+id/txtStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Protecao: DESLIGADA" android:textSize="20sp" android:textStyle="bold" />
+<TextView android:id="@+id/txtBlocked" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bloqueados agora: 0" android:textSize="16sp" android:layout_marginTop="4dp" />
+<Button android:id="@+id/btnVpn" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="LIGAR / DESLIGAR PROTECAO (VPN)" android:layout_marginTop="12dp" />
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+<Button android:id="@+id/btnAll" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Todos" />
+<Button android:id="@+id/btnBlocked" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Bloqueados" />
+<Button android:id="@+id/btnRefresh" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Atualizar" />
+</LinearLayout>
+<Button android:id="@+id/btnUnblockAll" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Liberar todos" />
+<androidx.appcompat.widget.SearchView android:id="@+id/search" android:layout_width="match_parent" android:layout_height="wrap_content" android:queryHint="Pesquisar app..." />
+<androidx.recyclerview.widget.RecyclerView android:id="@+id/recycler" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>

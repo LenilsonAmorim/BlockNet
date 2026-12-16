@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="6dp" app:cardElevation="2dp" app:cardCornerRadius="12dp">
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp" android:gravity="center_vertical">
+<ImageView android:id="@+id/imgIcon" android:layout_width="48dp" android:layout_height="48dp" />
+<LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:paddingStart="12dp">
+<TextView android:id="@+id/txtName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" android:textStyle="bold" />
+<TextView android:id="@+id/txtPkg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" />
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp">
+<TextView android:text="Wi-Fi " android:layout_width="wrap_content" android:layout_height="wrap_content" />
+<Switch android:id="@+id/switchWifi" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+<TextView android:text="  Dados " android:layout_width="wrap_content" android:layout_height="wrap_content" />
+<Switch android:id="@+id/switchMobile" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>
+</androidx.cardview.widget.CardView>
