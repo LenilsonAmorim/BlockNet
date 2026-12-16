@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:orientation="vertical"
+ android:layout_width="match_parent"
+ android:layout_height="match_parent"
+ android:padding="16dp">
+ <TextView android:id="@+id/txtStatus"
+  android:layout_width="wrap_content"
+  android:layout_height="wrap_content"
+  android:text="Protecao: DESLIGADA"
+  android:textSize="20sp"
+  android:textStyle="bold" />
+ <Button android:id="@+id/btnVpn"
+  android:layout_width="match_parent"
+  android:layout_height="wrap_content"
+  android:text="LIGAR / DESLIGAR PROTECAO (VPN)"
+  android:layout_marginTop="12dp" />
+ <TextView android:layout_width="wrap_content"
+  android:layout_height="wrap_content"
+  android:text="Aperta o botao e aceita a VPN. Depois a gente coloca a lista de apps."
+  android:layout_marginTop="12dp" />
+</LinearLayout>
